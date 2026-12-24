@@ -1,6 +1,6 @@
 {
-  "code": 3,
-  "name": "1.2",
-  "sha256": "08be13ae8b3f1d440e9a8277f092af736f8372a9f43ac9c5843c5982dba9e693",
-  "notes": "The star swooshes off when you scroll Today, and slams back in at the top."
+  "code": 4,
+  "name": "1.3",
+  "sha256": "bec8fa91cfd21968e546df35ba5952cdac601a6a7eedc9d190b8d707775c2468",
+  "notes": "New Friends tab: see each other's week, streak and best lifts.\nYour data can back itself up to a private place on GitHub."
 }
