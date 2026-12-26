@@ -1,6 +1,6 @@
 {
-  "code": 5,
-  "name": "1.4",
-  "sha256": "23d1939a6f04a9fb769992abfc22deca7d0da43bfd46932a5d0915d95594d48c",
-  "notes": "New theme: Acid Meltdown, in four colours. Tap the sun on Today to switch.\nHome screen widgets: today, streak, weight, next run, you vs your friend. They follow your theme.\nNew updates now show up right away."
+  "code": 6,
+  "name": "1.5",
+  "sha256": "c73f54df50ef79f8f2cd85fa0285c362882432ad2646a2a176fb6b9a256b11dd",
+  "notes": "Softer colours in Acid Meltdown, easier on the eyes.\nThe widgets match."
 }
