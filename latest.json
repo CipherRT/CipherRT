@@ -1,6 +1,6 @@
 {
-  "code": 7,
-  "name": "1.6",
-  "sha256": "b93b29c98aff7d1a38e3eedf1522d27decb99317ec79004c5c44033db618f6ab",
-  "notes": "New theme: Cold Blood. Find it under Themes.\nAdd your own character pictures. They stay on your phone.\nA second picture set unlocks after a 4-week streak.\nThe widgets match."
+  "code": 8,
+  "name": "1.6.1",
+  "sha256": "e2cff27081439c11a9ae60d3d0c5a55c40665945486c64c930c18e991d165e41",
+  "notes": "Cold Blood runs much smoother.\nPictures load without stuttering the app."
 }
