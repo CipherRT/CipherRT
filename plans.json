@@ -2,14 +2,14 @@
   "v": 1,
   "plans": [
     {
-      "id": "pull-ups",
-      "name": "Pull-ups on chest day",
-      "file": "pull-ups.gymplan.json",
+      "id": "cipher",
+      "name": "Cipher",
+      "file": "cipher.gymplan.json",
       "rev": 1
     },
     {
       "id": "lelouch",
-      "name": "Lelouch vi Britannia",
+      "name": "Lelouch",
       "file": "lelouch.gymplan.json",
       "rev": 1
     }
