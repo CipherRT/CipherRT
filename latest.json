@@ -1,6 +1,6 @@
 {
-  "code": 8,
-  "name": "1.6.1",
-  "sha256": "e2cff27081439c11a9ae60d3d0c5a55c40665945486c64c930c18e991d165e41",
-  "notes": "Cold Blood runs much smoother.\nPictures load without stuttering the app."
+  "code": 9,
+  "name": "1.7",
+  "sha256": "37f297e4f7ad0d7ee8a7a9b8ec40a95c7f2e3079c452ea09ce09cdfddc74e904",
+  "notes": "Pick your plan once: Cipher or Lelouch.\nYour plan now updates by itself when you open the app.\nLogged workouts and this week's done days stay."
 }
