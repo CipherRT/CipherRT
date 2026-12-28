@@ -1,0 +1,405 @@
+{
+ "type": "gym-plan",
+ "v": 1,
+ "plan": {
+  "name": "Chest Monday, back Thursday",
+  "days": [
+   {
+    "name": "Upper A, chest",
+    "freq": 1,
+    "run": true,
+    "list": [
+     {
+      "name": "Smith machine incline press",
+      "sets": 3,
+      "lo": 6,
+      "hi": 10,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Pull-ups",
+      "sets": 3,
+      "lo": 5,
+      "hi": 10,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Machine chest press",
+      "sets": 3,
+      "lo": 8,
+      "hi": 12,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Low-to-high cable fly",
+      "sets": 3,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Cable lateral raise",
+      "sets": 3,
+      "lo": 12,
+      "hi": 20,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Reverse pec deck",
+      "sets": 3,
+      "lo": 12,
+      "hi": 20,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Cable curl",
+      "sets": 2,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Overhead cable triceps extension",
+      "sets": 2,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     }
+    ]
+   },
+   {
+    "name": "Lower A",
+    "freq": 1,
+    "list": [
+     {
+      "name": "Seated leg curl",
+      "sets": 4,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Hack squat",
+      "sets": 3,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Leg extension",
+      "sets": 3,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Hip abductor",
+      "sets": 3,
+      "lo": 12,
+      "hi": 20,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Hip adductor",
+      "sets": 3,
+      "lo": 12,
+      "hi": 20,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Machine lateral raise",
+      "sets": 3,
+      "lo": 12,
+      "hi": 20,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Cable curl",
+      "sets": 2,
+      "lo": 12,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Cable crunch",
+      "sets": 3,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     }
+    ]
+   },
+   {
+    "name": "Easy bike",
+    "freq": 1,
+    "kind": "bike",
+    "list": []
+   },
+   {
+    "name": "Upper B, back",
+    "freq": 1,
+    "run": true,
+    "list": [
+     {
+      "name": "Cable wide-grip row",
+      "sets": 4,
+      "lo": 8,
+      "hi": 12,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Wide-grip lat pulldown",
+      "sets": 3,
+      "lo": 8,
+      "hi": 12,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Seated cable row",
+      "sets": 4,
+      "lo": 8,
+      "hi": 12,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Pec deck",
+      "sets": 3,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Cable lateral raise",
+      "sets": 3,
+      "lo": 12,
+      "hi": 20,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Cable curl",
+      "sets": 3,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Tricep rope pushdown",
+      "sets": 3,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Weighted sit-up",
+      "sets": 3,
+      "lo": 10,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     }
+    ]
+   },
+   {
+    "name": "Lower B",
+    "freq": 1,
+    "list": [
+     {
+      "name": "Leg press",
+      "sets": 4,
+      "lo": 8,
+      "hi": 12,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Seated leg curl",
+      "sets": 4,
+      "lo": 8,
+      "hi": 12,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Machine hip thrust",
+      "sets": 3,
+      "lo": 8,
+      "hi": 12,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Leg extension",
+      "sets": 3,
+      "lo": 12,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Hip adductor",
+      "sets": 3,
+      "lo": 12,
+      "hi": 20,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Machine shoulder press",
+      "sets": 3,
+      "lo": 8,
+      "hi": 12,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Machine lateral raise",
+      "sets": 3,
+      "lo": 12,
+      "hi": 20,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     },
+     {
+      "name": "Tricep rope pushdown",
+      "sets": 2,
+      "lo": 12,
+      "hi": 15,
+      "drop": 0,
+      "fail": false,
+      "opt": false,
+      "side": false,
+      "sup": false
+     }
+    ]
+   },
+   {
+    "name": "Rest",
+    "freq": 1,
+    "kind": "rest",
+    "list": []
+   },
+   {
+    "name": "Long run",
+    "freq": 1,
+    "kind": "run",
+    "list": []
+   }
+  ]
+ }
+}

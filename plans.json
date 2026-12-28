@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "plans": [
+    {
+      "id": "pull-ups",
+      "name": "Pull-ups on chest day",
+      "file": "pull-ups.gymplan.json",
+      "rev": 1
+    },
+    {
+      "id": "rows",
+      "name": "Cable row on chest day",
+      "file": "rows.gymplan.json",
+      "rev": 1
+    }
+  ]
+}
