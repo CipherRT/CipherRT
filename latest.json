@@ -1,6 +1,6 @@
 {
-  "code": 10,
-  "name": "1.8",
-  "sha256": "ec3c6b6c5711d52c7870911b31dbf45d9de66eaa8915b375e509f342719670fa",
-  "notes": "New theme: Afterimage, in dark or paper. Find it in Themes.\nAll five home screen widgets match it.\nYour workouts, weights and plan stay."
+  "code": 11,
+  "name": "1.8.1",
+  "sha256": "d76a0c64566c581877f1704742b51b799420bcbe86c2bd9d1eff36f8f2c0342d",
+  "notes": "Afterimage is sharp now and stays that way.\nYour workouts, weights and plan stay."
 }
